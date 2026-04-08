@@ -1,0 +1,257 @@
+/* .mainlayout {
+  background: linear-gradient(
+      to bottom,
+      rgba(255, 255, 255, 0.15) 0%,
+      rgba(0, 0, 0, 0.15) 100%
+    ),
+    radial-gradient(
+        at top center,
+        rgba(252, 51, 51, 0.4) 0%,
+        rgba(0, 0, 0, 0.4) 120%
+      )
+      #989898;
+  background-blend-mode: multiply, multiply;
+  height: 100vh;
+}
+
+#menu {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 100px;
+  flex-direction: row;
+}
+
+#card-image {
+  border-radius: 0px;
+  height: 200px;
+  width: 250px;
+  margin-left: 20px;
+  background: transparent;
+}
+
+#card-image-profile {
+  height: 201px;
+  width: 220px;
+  margin-left: 30px;
+  background: transparent;
+}
+
+#card-image-inventory {
+  border-radius: 0%;
+  height: 200px;
+  width: 230px;
+  margin-left: 20px;
+  background: transparent;
+}
+
+#navbarid {
+  width: 120px;
+  background: transparent;
+  margin-left: 6px;
+}
+
+#staff {
+  display: flex;
+  text-align: center;
+  height: 50px;
+  backdrop-filter: blur(5px);
+  filter: contrast(80%);
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+}
+  
+#card-image-table {
+  border-radius: 0%;
+  width: 230px;
+  height: 200px;
+  margin-left: 30px;
+  background: transparent;
+} 
+  
+.staff-panel-h3 {
+  height: 20px;
+  background: transparent;
+  color: rgb(0, 0, 0);
+<<<<<<< HEAD
+
+=======
+>>>>>>> bed69df484a4a3fbad402ee633ba7550a86ff197
+}
+  
+#btn {
+  background-color: blue;
+  color: white;
+  width: 250px;
+}
+
+#btn:hover {
+  background-color: black;
+  transition: 0.5s ease;
+  border-radius: 20px;
+  color: white;
+} */
+
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;700;800&display=swap");
+
+.staff-container {
+  display: flex;
+  min-height: 100vh;
+  font-family: "DM Sans", sans-serif;
+  background: linear-gradient(180deg, #ffffff 0%, #f7f3ec 100%);
+}
+
+.staff-nav {
+  width: 286px;
+  padding: 1.2rem;
+  border-right: 1px solid rgba(0, 0, 0, 0.08);
+  background: #111111;
+  backdrop-filter: blur(18px);
+}
+
+.staff-nav ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.staff-nav ul li a {
+  text-decoration: none;
+}
+
+.staff-logo,
+.staff-a {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  width: 100%;
+  padding: 0.95rem 1rem;
+  border-radius: 18px;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.staff-logo {
+  justify-content: center;
+  margin-bottom: 0.9rem;
+  font-family: "Cormorant Garamond", serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.staff-a {
+  color: rgba(255, 255, 255, 0.84);
+}
+
+.staff-a:hover {
+  background: rgba(230, 126, 34, 0.16);
+}
+
+.staff-nav .fas {
+  width: 24px;
+  text-align: center;
+}
+
+.staff-nav-item {
+  margin-left: 0;
+}
+
+.staff-main {
+  width: 100%;
+  padding: 1.5rem;
+}
+
+.staff-main-course {
+  margin-top: 0;
+}
+
+.staff-course-box {
+  padding: 1.2rem;
+  border-radius: 28px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: #ffffff;
+  box-shadow: 0 18px 32px rgba(0, 0, 0, 0.06);
+}
+
+.staff-course-box .course {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.box-staff {
+  position: relative;
+  overflow: hidden;
+  padding: 1.25rem;
+  border-radius: 24px;
+  background: #fafafa;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.box-staff::before {
+  content: "";
+  position: absolute;
+  inset: auto -16px -18px auto;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(230, 126, 34, 0.14), transparent 70%);
+}
+
+.box-staff h3 {
+  margin: 0 0 0.35rem;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 2rem;
+  color: var(--text);
+}
+
+.box-staff p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.box-staff button {
+  margin-top: 2rem;
+  padding: 0.75rem 1.1rem;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #e67e22, #f39c54);
+  color: #ffffff;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.box-staff button:hover {
+  transform: translateY(-1px);
+}
+
+.box-staff i {
+  float: right;
+  margin: -12px 0 0;
+  font-size: 5rem;
+  color: rgba(230, 126, 34, 0.9);
+}
+
+@media (max-width: 1100px) {
+  .staff-course-box .course {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .staff-container {
+    flex-direction: column;
+  }
+
+  .staff-nav {
+    width: 100%;
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .staff-main {
+    padding: 1rem;
+  }
+}

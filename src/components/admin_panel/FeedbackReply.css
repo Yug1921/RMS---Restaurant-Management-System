@@ -1,0 +1,9 @@
+.feedbackcontainer{
+    z-index: 1;
+    border: 2px solid black;
+    width: 400px;
+    height: 200px;
+    background-color: white;
+    position: absolute;
+    left: 600px;
+}

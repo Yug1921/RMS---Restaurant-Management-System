@@ -1,0 +1,12 @@
+#addfood_item_image_display {
+  height: 150px;
+  width: 150px;
+  margin-top: 30px;
+  border-radius: 30px;
+}
+#addfood_item_file_handle {
+  border: 2px solid black;
+  width: 250px;
+  margin-right: 10px;
+  cursor: pointer;
+}

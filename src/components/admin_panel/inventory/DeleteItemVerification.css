@@ -1,0 +1,11 @@
+.box
+{
+    border: 2px solid #000000;
+    position: absolute;
+    padding: 25px;
+    left: 30%;
+    top: 35%;
+    z-index: 1;
+    background-color: white;
+    border-radius: 20px;
+}

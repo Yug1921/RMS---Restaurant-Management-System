@@ -1,0 +1,83 @@
+/* .tb-card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin: 10px;
+  }
+  
+  .tb-card-header {
+    background-color: #f0f0f0;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+  }
+  
+  .tb-card-body {
+    padding: 10px;
+    font-size: 20px;
+    font-family: sans-serif;
+  }
+  .tb-grid-container {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 5px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+  }
+  
+  .tb-grid-item {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+    cursor: pointer;
+  }
+  
+  .tb-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .tb-confirm {
+    height: 50px;
+    width: 170px;
+    font-size: 20px;
+  }
+  
+  .tb-grid-item-reserved{
+      background-color: red;
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+    cursor: pointer;
+  }
+  
+  .nr-btn{
+      background-color: #ff5959;
+      font-size: 20px;
+  }
+  .ng-btn{
+      background-color: #67ff59;
+      font-size: 20px;
+  } */
+
+  .tables-grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); /* Responsive grid */
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .tables-grid-item {
+    padding: 10px;
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  .tables-grid-item:hover {
+    background-color: #e0e0e0;
+  }

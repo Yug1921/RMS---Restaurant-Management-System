@@ -1,0 +1,147 @@
+@import url("https://fonts.googleapis.com/css2?family=Oswald:wght@200;600&display=swap");
+
+.manage-menu-section {
+  background: #f7f3ec;
+  min-height: 100vh;
+  max-height: fit-content;
+  font-family: "Oswald", sans-serif;
+  color: #121212;
+}
+.AdminManageMenurow {
+  padding: 0 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+.admin-menu-card {
+  border-radius: 24px;
+  position: relative;
+  height: 280px;
+  width: 100%;
+  margin: 0;
+  transition: transform 180ms ease;
+  perspective: 1200px;
+  cursor: pointer;
+}
+.admin-menu-card:hover .cover {
+  transform: rotateX(0deg) rotateY(-180deg);
+}
+.admin-menu-card:hover .cover:before {
+  transform: translateZ(30px);
+}
+.admin-menu-card:hover .cover:after {
+  background-color: rgba(17, 17, 17, 0.72);
+}
+.admin-menu-card:hover .cover h3 {
+  transform: translateZ(100px);
+}
+.admin-menu-card:hover .cover .price {
+  transform: translateZ(60px);
+}
+.admin-menu-card:hover .cover a {
+  transform: translateZ(-60px) rotatey(-180deg);
+}
+.admin-menu-card .cover {
+  border-radius: 24px;
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  transform-style: preserve-3d;
+  transition: ease all 2.3s;
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+.admin-menu-card .cover:before {
+  content: "";
+  border-radius: 24px;
+  position: absolute;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: none;
+  top: 20px;
+  left: 20px;
+  right: 20px;
+  bottom: 20px;
+  z-index: 2;
+  transition: ease all 2.3s;
+  transform-style: preserve-3d;
+  transform: translateZ(0px);
+}
+.admin-menu-card .cover:after {
+  content: "";
+  border-radius: 24px;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  right: 0px;
+  bottom: 0px;
+  z-index: 2;
+  transition: ease all 1.3s;
+  background: rgba(17, 17, 17, 0.34);
+}
+/* .admin-menu-card .cover.item-a {
+  background-image: url("https://media.istockphoto.com/id/1457979959/photo/snack-junk-fast-food-on-table-in-restaurant-soup-sauce-ornament-grill-hamburger-french-fries.webp?b=1&s=170667a&w=0&k=20&c=A_MdmsSdkTspk9Mum_bDVB2ko0RKoyjB7ZXQUnSOHl0=");
+} */
+
+/* https://media.istockphoto.com/id/1457979959/photo/snack-junk-fast-food-on-table-in-restaurant-soup-sauce-ornament-grill-hamburger-french-fries.webp?b=1&s=170667a&w=0&k=20&c=A_MdmsSdkTspk9Mum_bDVB2ko0RKoyjB7ZXQUnSOHl0= */
+
+.admin-menu-card .cover.item-b {
+  background-image: url("https://images.unsplash.com/photo-1497250681960-ef046c08a56e?auto=format&fit=crop&w=600&q=80");
+}
+.admin-menu-card .cover.item-c {
+  background-image: url("https://images.unsplash.com/photo-1525945518069-b924046d1385?auto=format&fit=crop&w=600&q=80");
+}
+.admin-menu-card .cover h3 {
+  font-weight: 600;
+  position: absolute;
+  bottom: 70px;
+  left: 50px;
+  color: white;
+  transform-style: preserve-3d;
+  transition: ease all 2.3s;
+  z-index: 3;
+  font-size: 2.5em;
+  transform: translateZ(0px);
+}
+.admin-menu-card .cover .AdminMenuprice {
+  font-weight: 200;
+  position: absolute;
+  top: 40px;
+  right: 50px;
+  color: white;
+  transform-style: preserve-3d;
+  transition: ease all 2.3s;
+  z-index: 4;
+  font-size: 2em;
+  transform: translateZ(0px);
+}
+.admin-menu-card .admin-menu-card-back {
+  border-radius: 24px;
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  background: #ffffff;
+  transform-style: preserve-3d;
+  transition: ease all 2.3s;
+  transform: translateZ(-1px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.admin-menu-card .admin-menu-card-back a {
+  transform-style: preserve-3d;
+  transition: ease transform 2.3s, ease background 0.5s;
+  transform: translateZ(-1px) rotatey(-180deg);
+  background: #ffffff;
+  border: 1px solid #121212;
+  font-weight: 600;
+  font-size: 1.3em;
+  color: #121212;
+  padding: 14px 32px;
+  outline: none;
+  text-decoration: none;
+}
+.admin-menu-card .admin-menu-card-back a:hover {
+  background-color: #e67e22;
+  color: #ffffff;
+}

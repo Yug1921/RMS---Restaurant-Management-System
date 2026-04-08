@@ -1,0 +1,29 @@
+
+.alert-dark {
+  background: var(--dark);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 80%;
+  margin-left: 130px;
+}
+.reservation{
+  color: aliceblue;
+  border-radius: 20px;
+  font-size: 30px;
+}
+.notification_main{
+  background-color: black;
+  height: 100vh;
+  padding: 150px;
+}
+
+.alert-red{
+  background-color: red;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+  width: 80%;
+  margin-left: 130px;
+}

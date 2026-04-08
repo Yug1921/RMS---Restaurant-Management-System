@@ -1,0 +1,36 @@
+#input-width {
+  display: inline-block;
+  width: 500px;
+  margin: 10px;
+}
+#male {
+  width: 150px;
+  left: 180px;
+  position: absolute;
+  display: inline-block;
+}
+#gender {
+  flex-direction: column;
+  position: relative;
+}
+#gender h3 {
+  width: 38%;
+}
+#salary{
+  position: relative;
+  top: -9px;
+}
+#labelsalary{
+  position: absolute;
+  top: -9px;
+}
+#submitbutton{
+  background: transparent;
+  border-style: none;
+}
+#flexRadioDefault1{
+  background-color: black;
+}
+#view-staff{
+  margin-left: 20px;
+}

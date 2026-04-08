@@ -1,0 +1,78 @@
+.admin-container-manage-reservation {
+  margin-top: 0;
+  padding: 0;
+}
+
+.admin-container-manage-reservation h2 {
+  margin: 0 0 1.25rem;
+  text-align: left;
+  color: #121212;
+  font-family: "Cormorant Garamond", serif;
+  font-size: clamp(1.8rem, 4vw, 3rem);
+}
+
+.admin-reservation-table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 24px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: #ffffff;
+  box-shadow: 0 18px 32px rgba(0, 0, 0, 0.06);
+}
+
+.admin-reservation-table th,
+.admin-reservation-tbody td {
+  padding: 1rem 0.9rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  color: #121212;
+  font-family: "DM Sans", sans-serif;
+}
+
+.admin-reservation-table th {
+  color: #e67e22;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.84rem;
+}
+
+.admin-reservation-tbody tr:hover {
+  background: rgba(230, 126, 34, 0.05);
+}
+
+.admin-reservation-btn1,
+.admin-reservation-btn2 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 92px;
+  padding: 0.65rem 0.9rem;
+  border-radius: 999px;
+  text-decoration: none;
+  color: #0f1222;
+  font-weight: 700;
+  transition: transform 160ms ease, filter 160ms ease;
+}
+
+.admin-reservation-btn1 {
+  background: linear-gradient(135deg, #e67e22, #f39c54);
+}
+
+.admin-reservation-btn2 {
+  background: #111111;
+  color: #ffffff;
+}
+
+.admin-reservation-btn1:hover,
+.admin-reservation-btn2:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.03);
+}
+
+@media (max-width: 900px) {
+  .admin-reservation-table {
+    display: block;
+    overflow-x: auto;
+  }
+}
